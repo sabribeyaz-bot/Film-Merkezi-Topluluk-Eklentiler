@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 2,
+  "id": "topluluk-eklentiler",
+  "name": "sabribeyaz-bot",
+  "publicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAxDblKyfdw5MDSQ0Py8XIZzq+oOcW+XoXi2mvMjS3Cpx8QscY96kPg/A2e1d6JobjGnqTkTvWvFrVN6MPU30Ysy0slL71eJUQ7yDglYfyyzLqbrt9XwjmQJqotTwvBHkIur64Tj5T4gmbSNl5j2d8GwvxTernxZFZX0raKVOpRvBywRd4vrrwUZVrDhTI0V6I05LjBpOvKbhUavPuj3jduYxuw+sMwXTGfVXrKh923pquC2J+cPoIsh3ME73nP6fJmwAuRhiP7mTXVZs/ipTGS7LOmvfg9TyI9owKOps3RFQ+yZcQE/tFrujLHbOEFDED2iulI+JD9ADQZ9DvOPm2LQIDAQAB",
+  "revision": 1,
+  "plugins": [
+    {
+      "id": "r101",
+      "type": "resolver",
+      "name": "R101 (Show TV)",
+      "version": "1.0.0",
+      "description": "Show TV HLS/MP4 video cozumleyici",
+      "manifest": "packages/r101/1.0.0/manifest.json",
+      "manifestSha256": "a73e0caf92973aef801d2f67e21d8349aef61f3bddc2f66ee1baccd5d511178c",
+      "minAppVersion": "2.0.1",
+      "minCoreVersion": "2.1.8"
+    },
+    {
+      "id": "p101",
+      "type": "site",
+      "name": "Show TV",
+      "version": "1.0.0",
+      "description": "Show TV resmi dizi katalog ve bolum adaptoru",
+      "manifest": "packages/p101/1.0.0/manifest.json",
+      "manifestSha256": "da9e37212cc1cec6ba4b1eff9d010d9cd10dfffd257e0320fd39d1006e63719f",
+      "minAppVersion": "2.0.1",
+      "minCoreVersion": "2.1.8"
+    },
+    {
+      "id": "r102",
+      "type": "resolver",
+      "name": "R102 (Kanal D)",
+      "version": "1.0.0",
+      "description": "Kanal D HLS video cozumleyici",
+      "manifest": "packages/r102/1.0.0/manifest.json",
+      "manifestSha256": "b584a7c4bbaa7116eec910389b25741b53489304adeaf65939fc19e3ef1d4bfd",
+      "minAppVersion": "2.0.1",
+      "minCoreVersion": "2.1.8"
+    },
+    {
+      "id": "p102",
+      "type": "site",
+      "name": "Kanal D",
+      "version": "1.0.0",
+      "description": "Kanal D resmi dizi katalog ve bolum adaptoru",
+      "manifest": "packages/p102/1.0.0/manifest.json",
+      "manifestSha256": "f1418063d343f753432bff46ae1a297e59692745aff7fae6eedc3e7fa67bcdf5",
+      "minAppVersion": "2.0.1",
+      "minCoreVersion": "2.1.8"
+    },
+    {
+      "id": "r103",
+      "type": "resolver",
+      "name": "R103 (ATV)",
+      "version": "1.0.0",
+      "description": "ATV MP4/HLS video cozumleyici",
+      "manifest": "packages/r103/1.0.0/manifest.json",
+      "manifestSha256": "e58e14affb3a40de653ff209a20a9d46943bc0d6ca1122b1010582352ce98ed7",
+      "minAppVersion": "2.0.1",
+      "minCoreVersion": "2.1.8"
+    },
+    {
+      "id": "p103",
+      "type": "site",
+      "name": "ATV",
+      "version": "1.0.0",
+      "description": "ATV resmi dizi katalog ve bolum adaptoru",
+      "manifest": "packages/p103/1.0.0/manifest.json",
+      "manifestSha256": "38fa754aa09e836065f503f217ebf07e9f50d506454f536c3e6f91a6e850ede4",
+      "minAppVersion": "2.0.1",
+      "minCoreVersion": "2.1.8"
+    }
+  ],
+  "alternatives": []
+}
